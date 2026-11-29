@@ -5,9 +5,9 @@ Fast Plex client for a Samsung QN85B (Tizen 6.5, Chromium M85). GPL-3.0-only. Se
 ```bash
 cp .env.example .env   # TV_IP stays out of git
 npm ci
-npm test
-npm run dev            # browser UI on 127.0.0.1:5173
 npm run build          # apps/tizen/dist, Chrome 85 target
+npm test               # includes a check of the generated widget HTML
+npm run dev            # browser UI on 127.0.0.1:5173
 npm run package:tizen  # signed Warp.wgt if Tizen Studio and a profile exist
 npm run tv             # build, package, install, launch
 ```
